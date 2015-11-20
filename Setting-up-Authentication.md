@@ -6,19 +6,19 @@ Authentication for the PennMobile server uses [Shibboleth](https://shibboleth.ne
 $URL=https://api.pennlabs.org
 ```
 
-1. Install Shibboleth and apache
+1) Install Shibboleth and apache
 
 ```shell
 sudo apt-get install apache2 libapache2-mod-shib2
 ```
 
-2. Check Metadata service to verify installation
+2) Check Metadata service to verify installation
 
 ```shell
 wget $URL/Shibboleth.sso/Metadata
 ```
 
-3. Edit `/etc/shibboleth/shibboleth2.xml`
+3) Edit `/etc/shibboleth/shibboleth2.xml`
 
 ```xml
 <ApplicationDefaults entityID="$URL/shibboleth"
@@ -26,13 +26,13 @@ wget $URL/Shibboleth.sso/Metadata
 <MetaDataProvider <!-- uncomment this -->
 ```
 
-4. Download `metadata.xml`
+4) Download `metadata.xml`
 
 ```
 wget -O metadata.xml https://idp.pennkey.upenn.edu/md/saml2-idp.pennkey.upenn.edu-metadata.xml
 ```
 
-5. Test on CGI using Perl
+5) Test on CGI using Perl
 
 `/etc/apache/apache2.conf`
 ```xml
@@ -57,4 +57,4 @@ for $key (sort keys %ENV) {
 }
 ```
 
-6. Proxying?
+6) Proxying?
