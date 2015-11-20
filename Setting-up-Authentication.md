@@ -23,6 +23,7 @@ wget $URL/Shibboleth.sso/Metadata
 ```xml
 <ApplicationDefaults entityID="$URL/shibboleth"
 <SSO entityID="https://idp.pennkey.upenn.edu/idp/shibboleth"
+<MetaDataProvider <!-- uncomment this -->
 ```
 
 4. Download `metadata.xml`
@@ -55,3 +56,5 @@ for $key (sort keys %ENV) {
   print qq($key="$ENV{$key}"\n);
 }
 ```
+
+6. Proxying?
