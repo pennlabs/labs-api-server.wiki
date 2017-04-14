@@ -1,5 +1,9 @@
 Authentication for the PennMobile server uses [Shibboleth](https://shibboleth.net/), a federated identity platform. The setup for this is quite convoluted, so bear with the install directions.
 
+## Requesting
+
+Email weblogin-help@isc.upenn.edu to request integration with PennKey SSO. You should provide the URL and they will guide you through the process.
+
 ## Setup
 
 ```shell
